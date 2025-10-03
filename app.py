@@ -103,9 +103,7 @@ elif page == "🔍 Search by Job Description":
                         st.write("**Recent Roles:**")
                         for exp in experience[:2]:
                             st.write(f"• {exp.get('title', 'N/A')} at {exp.get('company', 'N/A')}")
-                
-                if st.button(f"View Full Profile", key=f"view_{resume_id}"):
-                    st.json(features)
+            
         
         st.subheader(" AI Assessment for Top Candidates")
         jd_skills = extract_skills_from_text(jd_text, all_skills)

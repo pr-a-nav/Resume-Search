@@ -27,7 +27,7 @@ streamlit run app.py
 
 ## How to use
 1) Open the app in your browser (Streamlit will show the URL)
-2) Upload one or more resumes (PDF, DOCX, or TXT)
+2) Upload one or more resumes you can upload resumes from sample resumes folder (PDF, DOCX, or TXT)
 3) Go to “Search by Job Description”
 4) Paste the JD text and click Search
 5) See ranked results and a quick AI assessment for the top ones
