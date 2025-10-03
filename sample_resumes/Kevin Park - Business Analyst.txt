@@ -1,0 +1,58 @@
+Kevin Park
+Business Analyst | Data Analysis & Process Improvement
+kevin.park@email.com | (555) 123-4567 | Boston, MA
+
+PROFESSIONAL SUMMARY
+Analytical Business Analyst with 5+ years analyzing business processes and data. Expert in SQL, Excel, and business intelligence tools. Strong background in process improvement and stakeholder management.
+
+CORE SKILLS
+Analysis Tools: SQL, Excel (Advanced), Tableau, Power BI, Google Analytics
+Databases: PostgreSQL, MySQL, SQL Server, Oracle
+Business Intelligence: Data Visualization, Dashboard Creation, Reporting
+Process Improvement: Lean Six Sigma, Process Mapping, Workflow Analysis
+Project Management: Agile, Scrum, Stakeholder Management
+Other: Python Basics, R Basics, Statistical Analysis, Requirements Gathering
+
+WORK EXPERIENCE
+
+Senior Business Analyst | BusinessIntelligence Corp | Feb 2020 - Present
+• Analyzed business processes and identified improvement opportunities
+• Created interactive dashboards using Tableau and Power BI
+• Conducted data analysis using SQL and Excel for strategic decisions
+• Led process improvement initiatives reducing operational costs by 25%
+• Collaborated with stakeholders to gather and document requirements
+• Presented findings to senior management and board members
+• Mentored junior analysts and conducted training sessions
+
+Business Analyst | ProcessOptimization Inc | Jan 2018 - Jan 2020
+• Analyzed customer data and market trends using SQL and Excel
+• Created automated reports and dashboards for business stakeholders
+• Conducted root cause analysis for business problems
+• Supported project management activities and documentation
+• Collaborated with IT teams on system requirements and testing
+• Participated in agile development process and sprint planning
+
+Junior Analyst | DataInsights LLC | Jun 2017 - Dec 2017
+• Assisted in data analysis and report creation using Excel
+• Supported business intelligence activities and data validation
+• Created basic dashboards and visualizations
+• Participated in requirements gathering sessions
+• Maintained documentation and process maps
+• Supported senior analysts with research and analysis
+
+EDUCATION
+Bachelor of Business Administration | Boston University | 2017
+Business Analysis Certificate | International Institute of Business Analysis | 2018
+
+CERTIFICATIONS
+Certified Business Analysis Professional (CBAP)
+Tableau Desktop Specialist
+Microsoft Excel Expert Certification
+
+ACHIEVEMENTS
+• Led analysis that identified $500K+ cost savings opportunities
+• Improved reporting efficiency by 60% through automation
+• Created business intelligence framework used company-wide
+• Recognized as "Analyst of the Year" for two consecutive years
+
+

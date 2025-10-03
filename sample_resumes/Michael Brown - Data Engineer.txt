@@ -1,0 +1,55 @@
+Michael Brown
+Data Engineer | Big Data & Analytics
+michael.brown@email.com | (555) 789-0123 | Denver, CO
+
+PROFESSIONAL SUMMARY
+Experienced Data Engineer with 4+ years building scalable data pipelines and infrastructure. Expert in Python, Spark, and cloud platforms. Focused on data architecture and ETL processes.
+
+TECHNICAL SKILLS
+Programming: Python, SQL, Scala, Java
+Data Tools: Spark, Airflow, dbt, Kafka, Elasticsearch
+Databases: PostgreSQL, MySQL, MongoDB, Redis, Snowflake
+Cloud: AWS (S3, EMR, Lambda), GCP (BigQuery, Cloud Run)
+DevOps: Docker, Kubernetes, Terraform, CI/CD
+Other: Git, Linux, REST APIs, Apache Hive, Presto
+
+WORK EXPERIENCE
+
+Senior Data Engineer | DataFlow Systems | Jan 2021 - Present
+• Built real-time data pipeline processing 10M+ events daily using Spark and Kafka
+• Designed data warehouse architecture using Snowflake and dbt
+• Implemented ETL processes using Airflow reducing data processing time by 60%
+• Created data lake infrastructure on AWS S3 with automated data governance
+• Optimized SQL queries improving performance by 45%
+• Led migration from on-premise to cloud infrastructure
+
+Data Engineer | TechAnalytics Corp | Mar 2019 - Dec 2020
+• Developed batch processing systems using Python and Spark
+• Built data ingestion pipelines from multiple sources
+• Implemented data quality checks and monitoring using Great Expectations
+• Created automated data validation and alerting systems
+• Collaborated with data scientists on ML model deployment
+• Maintained and optimized database performance
+
+Junior Data Engineer | StartupData Inc | Jun 2018 - Feb 2019
+• Assisted in building data pipelines using Python and SQL
+• Worked with PostgreSQL and MySQL databases
+• Created data documentation and technical specifications
+• Supported data team with infrastructure maintenance
+• Participated in code reviews and testing procedures
+
+EDUCATION
+Bachelor of Science in Computer Science | University of Colorado | 2018
+Data Engineering Bootcamp | General Assembly | 2017
+
+CERTIFICATIONS
+AWS Certified Data Analytics - Specialty
+Apache Spark Developer Certification
+Snowflake SnowPro Core Certification
+
+PROJECTS
+• Built streaming data pipeline using Kafka and Spark Streaming
+• Created data quality monitoring dashboard using Grafana
+• Developed automated data backup and recovery system
+
+

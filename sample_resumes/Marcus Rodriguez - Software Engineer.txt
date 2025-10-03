@@ -1,0 +1,64 @@
+Marcus Rodriguez
+Senior Software Engineer | Full-Stack Developer
+marcus.rodriguez@email.com | (555) 345-6789 | Austin, TX
+
+PROFESSIONAL SUMMARY
+Passionate Software Engineer with 7+ years building scalable web applications and microservices. Expert in JavaScript, Python, and cloud technologies. Strong background in both frontend and backend development.
+
+TECHNICAL SKILLS
+Languages: JavaScript, TypeScript, Python, Java, Go, C++
+Frontend: React, Angular, Vue.js, HTML5, CSS3, Tailwind CSS
+Backend: Node.js, Express, FastAPI, Django, Spring Boot
+Databases: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch
+Cloud: AWS (EC2, Lambda, S3, RDS), Azure, Docker, Kubernetes
+DevOps: CI/CD, Jenkins, GitHub Actions, Terraform, Ansible
+Other: Git, Linux, REST APIs, GraphQL, Microservices
+
+WORK EXPERIENCE
+
+Senior Software Engineer | CloudTech Inc. | Feb 2021 - Present
+• Led development of microservices architecture serving 1M+ users daily
+• Built real-time chat application using WebSocket and Redis
+• Implemented CI/CD pipelines using GitHub Actions and Docker
+• Developed REST APIs and GraphQL endpoints using FastAPI and Node.js
+• Mentored junior developers and conducted code reviews
+• Optimized database queries improving response time by 50%
+• Deployed applications using Kubernetes and AWS EKS
+
+Software Engineer | WebSolutions LLC | Jan 2019 - Jan 2021
+• Developed responsive web applications using React and Angular
+• Created RESTful APIs using Django and PostgreSQL
+• Implemented authentication systems using JWT and OAuth
+• Built data visualization dashboards using D3.js and Chart.js
+• Collaborated with DevOps team on infrastructure automation
+• Participated in agile development process and sprint planning
+
+Junior Developer | StartupHub | Jun 2017 - Dec 2018
+• Built frontend components using React and JavaScript
+• Developed backend services using Python and Flask
+• Worked with MySQL database design and optimization
+• Implemented unit tests using Jest and pytest
+• Assisted in deployment and monitoring of applications
+• Contributed to open-source projects on GitHub
+
+EDUCATION
+Bachelor of Science in Computer Science | University of Texas at Austin | 2017
+Full-Stack Web Development Bootcamp | General Assembly | 2016
+
+CERTIFICATIONS
+AWS Certified Developer - Associate
+Google Cloud Professional Developer
+Certified Kubernetes Application Developer (CKAD)
+
+PROJECTS
+• Built e-commerce platform using React, Node.js, and MongoDB
+• Developed mobile app backend using Go and PostgreSQL
+• Created real-time analytics dashboard using Elasticsearch
+• Contributed to open-source library with 1K+ GitHub stars
+
+ACHIEVEMENTS
+• Led team that reduced application deployment time by 70%
+• Implemented security measures preventing 99.9% of potential vulnerabilities
+• Optimized application performance resulting in 40% faster load times
+• Mentored 5+ junior developers who advanced to senior roles
+

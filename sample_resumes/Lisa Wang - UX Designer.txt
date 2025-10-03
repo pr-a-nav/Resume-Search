@@ -1,0 +1,65 @@
+Lisa Wang
+Senior UX Designer | User Experience & Product Design
+lisa.wang@email.com | (555) 678-9012 | San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Creative UX Designer with 5+ years creating intuitive and engaging user experiences. Expert in user research, prototyping, and design systems. Passionate about human-centered design and accessibility.
+
+CORE SKILLS
+Design Tools: Figma, Sketch, Adobe XD, InVision, Miro, Principle
+Research: User Research, Usability Testing, UserTesting, User Interviews
+Prototyping: Interactive Prototypes, Wireframing, User Flows, Information Architecture
+Design Systems: Component Libraries, Design Tokens, Storybook
+Analytics: Google Analytics, Hotjar, A/B Testing, User Behavior Analysis
+Other: HTML/CSS, JavaScript Basics, Accessibility (WCAG), Mobile Design
+
+WORK EXPERIENCE
+
+Senior UX Designer | DesignTech Solutions | Feb 2021 - Present
+• Led UX design for mobile application with 2M+ active users
+• Conducted user research and usability testing using UserTesting platform
+• Created comprehensive Design System in Figma used by 20+ designers
+• Improved user task completion rate by 30% through iterative design process
+• Collaborated with product managers on feature prioritization using Miro
+• Mentored junior designers and conducted design reviews
+• Implemented accessibility standards (WCAG 2.1) across all products
+
+UX Designer | CreativeAgency Inc | Jan 2019 - Jan 2021
+• Designed user interfaces for web and mobile applications
+• Created wireframes and interactive prototypes using Adobe XD and InVision
+• Conducted user interviews and analyzed user behavior data
+• Collaborated with developers on design implementation
+• Designed responsive layouts for various screen sizes
+• Participated in design sprints and agile development process
+
+Junior Designer | StartupDesign Co | Jun 2017 - Dec 2018
+• Assisted in creating visual designs and user interface mockups
+• Supported user research activities and usability testing
+• Created design assets and iconography
+• Worked with marketing team on brand consistency
+• Participated in client presentations and design critiques
+• Maintained design documentation and style guides
+
+EDUCATION
+Bachelor of Fine Arts in Graphic Design | Art Institute of California | 2017
+UX Design Certificate | General Assembly | 2018
+
+CERTIFICATIONS
+Google UX Design Certificate
+Accessibility Fundamentals Certificate
+Design Thinking Certificate | IDEO
+
+ACHIEVEMENTS
+• Led redesign that increased user engagement by 45%
+• Created design system adopted by entire product organization
+• Improved accessibility compliance from 60% to 95%
+• Designed award-winning mobile app featured in App Store
+• Speaker at UX Design Conference 2023
+
+PROJECTS
+• Redesigned e-commerce checkout flow reducing cart abandonment by 25%
+• Created comprehensive user research playbook for design team
+• Developed accessibility guidelines and training materials
+• Designed mobile-first responsive website for healthcare platform
+
+

@@ -1,0 +1,51 @@
+Alex Chen
+Data Scientist | Machine Learning Engineer
+alex.chen@email.com | (555) 123-4567 | San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Experienced Data Scientist with 5+ years developing ML models and data pipelines. Expert in Python, TensorFlow, PyTorch, and cloud platforms. Led end-to-end ML projects from data collection to model deployment.
+
+TECHNICAL SKILLS
+Programming: Python, R, SQL, JavaScript
+ML/AI: TensorFlow, PyTorch, scikit-learn, Keras, Transformers, Hugging Face
+Data Tools: Pandas, NumPy, Spark, Airflow, dbt, Snowflake, BigQuery
+Cloud: AWS (SageMaker, Lambda, S3), GCP (Vertex AI, Cloud Run)
+Visualization: Tableau, Power BI, Matplotlib, Seaborn
+Other: Docker, Kubernetes, Git, Linux, REST APIs
+
+WORK EXPERIENCE
+
+Senior Data Scientist | TechCorp Inc. | Jan 2022 - Present
+• Developed recommendation system using TensorFlow and PyTorch, improving user engagement by 25%
+• Built real-time ML pipeline using Airflow and Snowflake, processing 1M+ daily transactions
+• Led team of 3 data scientists on computer vision project using OpenCV and ONNX
+• Implemented MLOps practices with MLflow and SageMaker for model versioning
+• Collaborated with product team on A/B testing framework using Amplitude
+
+Data Scientist | DataFlow Solutions | Jun 2020 - Dec 2021
+• Created predictive models for customer churn using scikit-learn and XGBoost
+• Designed ETL pipelines using Spark and Apache Kafka for streaming data
+• Developed NLP models for sentiment analysis using spaCy and NLTK
+• Optimized database queries reducing processing time by 40%
+• Presented findings to stakeholders using Tableau dashboards
+
+Junior Data Analyst | AnalyticsPro | Aug 2019 - May 2020
+• Analyzed customer behavior data using Python and Pandas
+• Created automated reports using Python scripts and SQL
+• Collaborated with marketing team on campaign performance analysis
+• Maintained data quality standards and documentation
+
+EDUCATION
+Master of Science in Data Science | Stanford University | 2019
+Bachelor of Science in Computer Science | UC Berkeley | 2017
+
+CERTIFICATIONS
+AWS Certified Machine Learning - Specialty
+Google Cloud Professional Data Engineer
+TensorFlow Developer Certificate
+
+PROJECTS
+• Built end-to-end ML platform using FastAPI, Docker, and Kubernetes
+• Developed fraud detection model achieving 95% accuracy
+• Created automated data validation system using Great Expectations
+

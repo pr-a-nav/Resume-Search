@@ -1,0 +1,59 @@
+Robert Wilson
+DevOps Engineer | Cloud Infrastructure & Automation
+robert.wilson@email.com | (555) 901-2345 | Portland, OR
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 6+ years building and maintaining cloud infrastructure. Expert in AWS, Docker, Kubernetes, and CI/CD pipelines. Focused on automation and infrastructure as code.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS (EC2, S3, Lambda, EKS), Azure, GCP
+Containerization: Docker, Kubernetes, Helm, Docker Compose
+Infrastructure: Terraform, Ansible, CloudFormation
+CI/CD: Jenkins, GitHub Actions, GitLab CI, CircleCI
+Monitoring: Prometheus, Grafana, ELK Stack, CloudWatch
+Languages: Python, Bash, PowerShell, YAML
+Other: Linux, Git, REST APIs, Microservices, Security
+
+WORK EXPERIENCE
+
+Senior DevOps Engineer | CloudTech Solutions | Mar 2020 - Present
+• Designed and implemented multi-cloud infrastructure serving 2M+ users
+• Built CI/CD pipelines using Jenkins and GitHub Actions
+• Managed Kubernetes clusters with 500+ pods across multiple environments
+• Implemented infrastructure as code using Terraform and Ansible
+• Set up monitoring and alerting using Prometheus and Grafana
+• Led migration from on-premise to AWS cloud infrastructure
+• Mentored junior engineers and conducted DevOps training
+
+DevOps Engineer | ScaleUp Technologies | Jan 2018 - Feb 2020
+• Automated deployment processes reducing deployment time by 70%
+• Built containerized applications using Docker and Kubernetes
+• Implemented automated testing and quality gates in CI/CD
+• Managed AWS infrastructure including EC2, S3, and Lambda
+• Created disaster recovery and backup procedures
+• Collaborated with development teams on application architecture
+
+Systems Administrator | TechCorp Inc | Jun 2016 - Dec 2017
+• Maintained Linux servers and network infrastructure
+• Implemented security policies and access controls
+• Managed user accounts and permissions
+• Performed system backups and recovery procedures
+• Monitored system performance and resolved issues
+• Documented procedures and created technical documentation
+
+EDUCATION
+Bachelor of Science in Information Technology | Oregon State University | 2016
+AWS Solutions Architect Certification | Amazon Web Services | 2018
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Professional
+Certified Kubernetes Administrator (CKA)
+Terraform Associate Certification
+
+ACHIEVEMENTS
+• Reduced infrastructure costs by 40% through optimization
+• Implemented zero-downtime deployments for critical applications
+• Built disaster recovery system with 99.9% uptime
+• Led team that automated 90% of manual operations tasks
+
+

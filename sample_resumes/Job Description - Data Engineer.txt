@@ -1,0 +1,45 @@
+Data Engineer - Big Data & Analytics Platform
+
+Company: DataFlow Technologies
+Location: Denver, CO (Remote)
+Salary: $120,000 - $160,000
+
+Job Description:
+
+We are looking for a skilled Data Engineer to design, build, and maintain our data infrastructure and ETL pipelines. You will work with large-scale data processing systems, optimize data workflows, and ensure data quality and reliability across our analytics platform.
+
+Key Responsibilities:
+• Design and implement scalable data pipelines using Spark, Airflow, and Kafka
+• Build and maintain data warehouse architecture using Snowflake and dbt
+• Develop ETL processes for data ingestion from multiple sources
+• Optimize data processing performance and implement monitoring solutions
+• Collaborate with data scientists and analysts on data requirements
+• Implement data governance and quality assurance processes
+• Maintain and troubleshoot data infrastructure and systems
+
+Required Skills:
+• 4+ years experience in data engineering and ETL development
+• Strong proficiency in Python, SQL, Scala, and Java
+• Experience with big data tools: Spark, Airflow, dbt, Kafka, Elasticsearch
+• Database expertise: PostgreSQL, MySQL, MongoDB, Redis, Snowflake
+• Cloud platform experience: AWS (S3, EMR, Lambda), GCP (BigQuery, Cloud Run)
+• Knowledge of data warehousing concepts and best practices
+• Experience with version control (Git) and Linux environments
+
+Preferred Qualifications:
+• Bachelor's degree in Computer Science, Engineering, or related field
+• Experience with streaming data processing and real-time analytics
+• Knowledge of data lake architectures and data governance
+• Experience with containerization: Docker, Kubernetes
+• AWS Certified Data Analytics - Specialty certification
+• Experience with Apache Hive, Presto, or similar query engines
+
+What We Offer:
+• Competitive compensation and benefits package
+• Remote work flexibility and work-life balance
+• Professional development opportunities and training budget
+• Health insurance, dental, vision, and 401(k) matching
+• Modern development tools and cloud infrastructure
+• Collaborative team environment with growth opportunities
+
+

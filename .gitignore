@@ -1,0 +1,58 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Build/dist
+build/
+dist/
+*.egg-info/
+
+# Coverage/Reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# Project data artifacts (generated)
+# Ignore all generated resumes data, keep canonical skills list
+data/resumes/
+# Also ignore other serialized artifacts in data directories
+**/data/**/*.pkl
+**/data/**/*.pickle
+**/data/**/*.joblib
+**/data/**/*.json
+
+# Temporary files
+*.tmp
+*.bak

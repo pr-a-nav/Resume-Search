@@ -1,0 +1,46 @@
+Senior Data Scientist - Machine Learning & AI
+
+Company: TechInnovate Inc.
+Location: San Francisco, CA (Hybrid)
+Salary: $140,000 - $180,000
+
+Job Description:
+
+We are seeking a Senior Data Scientist to join our AI/ML team and drive the development of cutting-edge machine learning models and algorithms. You will work on complex data science problems, build scalable ML pipelines, and collaborate with cross-functional teams to deliver AI-powered solutions.
+
+Key Responsibilities:
+• Develop and deploy machine learning models using TensorFlow, PyTorch, and scikit-learn
+• Build end-to-end ML pipelines from data collection to model deployment
+• Implement MLOps practices using MLflow, SageMaker, and cloud platforms
+• Conduct advanced statistical analysis and A/B testing
+• Collaborate with engineering teams on model integration and optimization
+• Mentor junior data scientists and lead technical projects
+• Present findings and recommendations to stakeholders
+
+Required Skills:
+• 5+ years experience in data science and machine learning
+• Expert proficiency in Python, R, SQL, and statistical analysis
+• Strong experience with TensorFlow, PyTorch, scikit-learn, Keras
+• Experience with cloud platforms (AWS SageMaker, GCP Vertex AI)
+• Knowledge of ML/AI frameworks: Transformers, Hugging Face, OpenCV
+• Experience with data tools: Pandas, NumPy, Spark, Airflow, dbt
+• Strong background in statistical modeling and experimental design
+• Experience with visualization tools: Tableau, Power BI, Matplotlib
+
+Preferred Qualifications:
+• PhD or Master's degree in Data Science, Computer Science, or related field
+• Experience with deep learning and computer vision
+• Knowledge of NLP and natural language processing
+• Experience with real-time ML systems and streaming data
+• Published research papers or contributions to open-source ML projects
+• AWS Certified Machine Learning - Specialty certification
+
+What We Offer:
+• Competitive salary and equity package
+• Comprehensive health, dental, and vision insurance
+• Flexible work arrangements and remote work options
+• Professional development budget and conference attendance
+• State-of-the-art equipment and development tools
+• Collaborative and innovative work environment
+
+
